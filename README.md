@@ -6,7 +6,7 @@ I turn messy data into tested models, clear dashboards and decisions people can 
 
 📍 Based in Auckland · ✅ Eligible for a NZ Post-Study Work Visa (open work visa) · 💼 Open to graduate and analyst roles in **data analytics, BI, analytics engineering and risk**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-namratadatta04.github.io-3a9e94?style=for-the-badge)](https://namratadatta04.github.io/namratadatta/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-namratadatta04.github.io-3a9e94?style=for-the-badge)](https://namratadatta04.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/namrata-datta-9503431b4/)
 [![Email](https://img.shields.io/badge/Email-namratadatta.off%40gmail.com-e07a68?style=for-the-badge&logo=gmail&logoColor=white)](mailto:namratadatta.off@gmail.com)
 
