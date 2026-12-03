@@ -30,11 +30,11 @@ I turn messy data into tested models, clear dashboards and decisions people can 
 
 | Project | What it shows |
 |---|---|
-| [Data Professional Survey (Power BI)](https://github.com/NamrataDatta04/Data-Professional-Survey-With-Power-BI) | 630 data professionals: roles, salaries and job satisfaction |
-| [Airbnb Pricing Breakdown (Tableau)](https://github.com/NamrataDatta04/AirBnB-Pricing-Breakdown-using-Tableau) | Nightly price by zip code, month and bedrooms |
-| [Bike Sales Dashboard (Excel)](https://github.com/NamrataDatta04/Bike-Sales-Dashboard-with-Excel) | Which customers buy bikes, and who to target |
-| [Heart Disease Prediction](https://github.com/NamrataDatta04/Heart-Diseases-Prediction) | ML on imbalanced ECG data (ROC AUC 0.82) |
-| [AI Chatbot](https://github.com/NamrataDatta04/AI-Chatbot) | GPT-3.5 assistant and a QLoRA fine-tuned OpenLLaMA |
+| [Data Professional Survey (Power BI)](https://github.com/NamrataDatta04/Data-Professional-Survey-Power-BI) | 630 data professionals: roles, salaries and job satisfaction |
+| [Airbnb Pricing Breakdown (Tableau)](https://github.com/NamrataDatta04/AirBnB-Pricing-Breakdown-Tableau) | Nightly price by zip code, month and bedrooms |
+| [Bike Sales Dashboard (Excel)](https://github.com/NamrataDatta04/Bike-Sales-Dashboard-Excel) | Which customers buy bikes, and who to target |
+| [Heart Disease Prediction](https://github.com/NamrataDatta04/Heart-Diseases-Prediction-V2) | ML on imbalanced ECG data (ROC AUC 0.82) |
+| [AI Chatbot](https://github.com/NamrataDatta04/AI-Chatbot-v2) | GPT-3.5 assistant and a QLoRA fine-tuned OpenLLaMA |
 
 </details>
 
